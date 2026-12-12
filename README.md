@@ -1,0 +1,2 @@
+# InfoPanel.MpcBeFoobar2000Viewer
+InfoPanelのプラグインで、MPC-BE、foobar2000に特化して再生状況や歌詞を表示させるものです。
