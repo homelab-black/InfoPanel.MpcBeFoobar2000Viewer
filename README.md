@@ -13,6 +13,6 @@ https://github.com/homelab-black/turzx-mpcbe-monitor
 ## foobar2000 について
 Beefweb Remote Control のコンポーネント追加し、HTTP接続できるように設定してください。
 
-また、OpenLyricsのコンポーネントを追加し、Local fileesの以下の項目の設定をすると本プラグインの価値が飛躍的向上すると思います。
+また、OpenLyricsのコンポーネントを追加し、Local filesの以下の項目の設定をすると本プラグインの価値が飛躍的向上すると思います。
 - file name format : Lyrics\%filename%
 - Storage directory : Same directory as the track
