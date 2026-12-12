@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="../../github/infopanel/InfoPanel.Plugins.Graphics/InfoPanel.Plugins.Graphics.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="../../github/infopanel/InfoPanel.Plugins/InfoPanel.Plugins.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="InfoPanel.MpcBeFoobar2000Viewer/InfoPanel.MpcBeFoobar2000Viewer.csproj">
+    <Platform Project="x64" />
+  </Project>
+</Solution>
